@@ -1,0 +1,15 @@
+{
+  "geometries": [12, 20],
+  "simulation_limit": 12,
+  "output_dir": "/scratch.global/biss0052/pore_network_full_dataset_smoke",
+  "scratch_dir": "/scratch.global/biss0052/pore_network_full_dataset_smoke_work",
+  "workers": 1,
+  "threads_per_worker": 1,
+  "combined_threads": 2,
+  "baselines": ["B1", "B2"],
+  "laplacians": ["unnormalized", "normalized"],
+  "eigenvalues": [20],
+  "pca_components": [20],
+  "cluster_counts": [6, 7, 8],
+  "gallery": {"full": true, "representative": true, "page_size": 8}
+}

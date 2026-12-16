@@ -1,0 +1,24 @@
+{
+  "raw_dir": "/users/2/biss0052/data/pore_network/raw_zipped",
+  "legacy_dyn20": "/users/2/biss0052/data/pore_network/processed/dyn20",
+  "outcomes": "/users/2/biss0052/data/pore_network/outcomes/training_dataset_2100.csv",
+  "output_dir": "/scratch.global/biss0052/pore_network_full_dataset",
+  "scratch_dir": "/scratch.global/biss0052/pore_network_full_dataset_work",
+  "geometries": [12, 13, 14, 15, 16, 17, 18, 19, 20, 107],
+  "simulation_limit": null,
+  "baselines": ["B2"],
+  "laplacians": ["normalized"],
+  "eigenvalues": [50],
+  "pca_components": [20],
+  "cluster_counts": [6, 7, 8],
+  "workers": 4,
+  "threads_per_worker": 1,
+  "combined_threads": 8,
+  "gallery": {
+    "full": true,
+    "representative": true,
+    "include_distant": true,
+    "page_size": 16,
+    "dpi": 130
+  }
+}
